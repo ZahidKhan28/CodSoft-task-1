@@ -78,10 +78,11 @@ Delete tasks when no longer needed
 ☁️ Cloud sync (Supabase / Firebase)
 📅 Calendar integration
 🌙 Dark mode support
-👨‍💻 Author
 
 ---
 
+
+👨‍💻 Author
 
 Zahid Khan
 Aspiring Full Stack Developer
